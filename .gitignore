@@ -19,10 +19,10 @@ __pycache__/
 .ipynb_checkpoints/
 # Publish only the completed canonical notebook, not debug/starter notebooks.
 *.ipynb
-!/notebooks/instant-sprint02-project02-road-damage-detection.ipynb
-/notebooks/archive/
+!/notebooks/full_pipeline.ipynb
 
-# Local research, datasets, source configuration and planning documents
+# Local research, archives, datasets, source configuration and planning documents
+/archive/
 /research/
 /data/
 /config/
